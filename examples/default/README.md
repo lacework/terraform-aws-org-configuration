@@ -1,6 +1,6 @@
 # Default AWS Org Configuration Assessment with Lacework
 
-This scenario integrates an AWS Organzation with Lacework for cloud resource configuration assessment.
+This scenario integrates an AWS Organization with Lacework for cloud resource configuration assessment.
 
 ## Sample Code
 
@@ -29,7 +29,7 @@ module "aws_org_configuration" {
   organization_unit      = "org-unit"
   cf_resource_prefix     = "prefix"
 
-  // Do not hardcode senstive values here.
+  // Do not hardcode sensitive values here.
   // Use command-line, environment variables or git-ignored secrets.tfvars file
   lacework_access_key_id = var.lacework_access_key_id
   lacework_secret_key    = var.lacework_secret_key
